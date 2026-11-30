@@ -1,13 +1,8 @@
 # Robaws — sitemap diff
 
-Bijgewerkt: 2026-11-23T16:56:13.001211+00:00
+Bijgewerkt: 2026-11-30T17:53:40.301322+00:00
 
-NEW: 4  |  REMOVED: 0  |  LASTMOD_CHANGED: 6 (zwak signaal)  |  UNCHANGED: 573
+NEW: 1  |  REMOVED: 0  |  LASTMOD_CHANGED: 7 (zwak signaal)  |  UNCHANGED: 576
 
-## /nl-BE/  (+2 / -0)
-- NEW: https://robaws.com/nl-BE/integraties/casadata-connectplatform
-- NEW: https://robaws.com/nl-BE/integraties/workmeister
-
-## /nl-NL/  (+2 / -0)
-- NEW: https://robaws.com/nl-NL/integraties/casadata-connectplatform
-- NEW: https://robaws.com/nl-NL/integraties/workmeister
+## /nl-BE/  (+1 / -0)
+- NEW: https://robaws.com/nl-BE/de-digitale-gereedschapskist/de-intelligente-bouw-wat-kan-ai-vandaag-al-betekenen
