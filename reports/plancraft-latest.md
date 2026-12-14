@@ -1,21 +1,13 @@
 # Plancraft — sitemap diff
 
-Bijgewerkt: 2026-12-07T17:57:54.628783+00:00
+Bijgewerkt: 2026-12-14T23:58:59.978314+00:00
 
-NEW: 1  |  REMOVED: 11  |  LASTMOD_CHANGED: 61 (zwak signaal)  |  UNCHANGED: 686
+NEW: 3  |  REMOVED: 1  |  LASTMOD_CHANGED: 83 (zwak signaal)  |  UNCHANGED: 664
 
-## /de-de/  (+1 / -5)
-- NEW: https://plancraft.com/de-de/plancraft-webinare/neues-jahr-neuer-ablauf-handwerksbetrieb-digital
-- REMOVED: https://plancraft.com/de-de/plancraft-webinare/anruf-zum-auftrag
-- REMOVED: https://plancraft.com/de-de/plancraft-webinare/schluss-mit-zettelwirtschaft
-- REMOVED: https://plancraft.com/de-de/plancraft-webinare/schneller-angebote-schreiben
-- REMOVED: https://plancraft.com/de-de/plancraft-webinare/schnellere-angebote-rechnungen-schreiben
-- REMOVED: https://plancraft.com/de-de/plancraft-webinare/so-digitalisierst-du-dein-handwerk
+## /de-de/  (+2 / -1)
+- NEW: https://plancraft.com/de-de/plancraft-webinare/bwa-mindestlohn-2027
+- NEW: https://plancraft.com/de-de/plancraft-webinare/handwerkschef-ohne-dauerstress
+- REMOVED: https://plancraft.com/de-de/plancraft-webinare/zettelwirtschaft-raus-struktur-rein
 
-## /de-at/  (+0 / -6)
-- REMOVED: https://plancraft.com/de-at/plancraft-webinare/anruf-zum-auftrag
-- REMOVED: https://plancraft.com/de-at/plancraft-webinare/plancraft-app
-- REMOVED: https://plancraft.com/de-at/plancraft-webinare/schluss-mit-zettelwirtschaft
-- REMOVED: https://plancraft.com/de-at/plancraft-webinare/schneller-angebote-schreiben
-- REMOVED: https://plancraft.com/de-at/plancraft-webinare/schnellere-angebote-rechnungen-schreiben
-- REMOVED: https://plancraft.com/de-at/plancraft-webinare/so-digitalisierst-du-dein-handwerk
+## /de-at/  (+1 / -0)
+- NEW: https://plancraft.com/de-at/plancraft-webinare/handwerkschef-ohne-dauerstress-strukturen-die-im-alltag-halten

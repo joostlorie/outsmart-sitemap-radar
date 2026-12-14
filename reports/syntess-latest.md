@@ -1,11 +1,8 @@
 # Syntess — sitemap diff
 
-Bijgewerkt: 2026-12-07T17:57:59.453387+00:00
+Bijgewerkt: 2026-12-14T23:59:05.925252+00:00
 
-NEW: 2  |  REMOVED: 0  |  LASTMOD_CHANGED: 1 (zwak signaal)  |  UNCHANGED: 47
+NEW: 1  |  REMOVED: 0  |  LASTMOD_CHANGED: 1 (zwak signaal)  |  UNCHANGED: 49
 
-## /event/  (+1 / -0)
-- NEW: https://www.syntess.nl/event/test-event/
-
-## /tab-pagina-test/  (+1 / -0)
-- NEW: https://www.syntess.nl/tab-pagina-test/
+## /demoaanvraag-campagne/  (+1 / -0)
+- NEW: https://www.syntess.nl/demoaanvraag-campagne/

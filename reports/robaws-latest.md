@@ -1,34 +1,15 @@
 # Robaws — sitemap diff
 
-Bijgewerkt: 2026-12-07T17:57:55.406798+00:00
+Bijgewerkt: 2026-12-14T23:59:01.104438+00:00
 
-NEW: 15  |  REMOVED: 4  |  LASTMOD_CHANGED: 0 (zwak signaal)  |  UNCHANGED: 580
+NEW: 4  |  REMOVED: 0  |  LASTMOD_CHANGED: 46 (zwak signaal)  |  UNCHANGED: 549
 
-## /nl-BE/  (+7 / -1)
-- NEW: https://robaws.com/nl-BE/blog/internationale-bouwploegen-zo-zorg-je-dat-werkbonnen-kloppen
-- NEW: https://robaws.com/nl-BE/blog/je-nacalculatie-klopt-pas-als-je-werkbonnen-kloppen
-- NEW: https://robaws.com/nl-BE/blog/onderhoud-en-interventies-opvolgen-met-digitale-werkbonnen
-- NEW: https://robaws.com/nl-BE/blog/urenregistratie-de-bouw
-- NEW: https://robaws.com/nl-BE/digitale-werkbonnen-bouw
-- NEW: https://robaws.com/nl-BE/functionaliteiten/dashboarding-en-analyses
-- NEW: https://robaws.com/nl-BE/functionaliteiten/realtime-inzicht-module
-- REMOVED: https://robaws.com/nl-BE/service-level-agreement
+## /nl-BE/  (+2 / -0)
+- NEW: https://robaws.com/nl-BE/functionaliteiten/klantenbeheer
+- NEW: https://robaws.com/nl-BE/functionaliteiten/nacalculatie
 
-## /de/  (+2 / -1)
-- NEW: https://robaws.com/de/funktionen/echtzeit-auswertungen-pro-modul
-- NEW: https://robaws.com/de/funktionen/kpi-dashboard-fuers-handwerk
-- REMOVED: https://robaws.com/de/service-level-agreement
+## /fr/  (+1 / -0)
+- NEW: https://robaws.com/fr/node/443
 
-## /en/  (+2 / -1)
-- NEW: https://robaws.com/en/functionalities/dashboarding-and-analytics
-- NEW: https://robaws.com/en/functionalities/real-time-insight-module
-- REMOVED: https://robaws.com/en/service-level-agreement
-
-## /nl-NL/  (+2 / -1)
-- NEW: https://robaws.com/nl-NL/functionaliteiten/dashboarding-en-analyses
-- NEW: https://robaws.com/nl-NL/functionaliteiten/realtime-inzicht-module
-- REMOVED: https://robaws.com/nl-NL/service-level-agreement
-
-## /fr/  (+2 / -0)
-- NEW: https://robaws.com/fr/fonctionnalites/analyses-par-module
-- NEW: https://robaws.com/fr/fonctionnalites/tableau-de-bord-et-analyses
+## /nl-NL/  (+1 / -0)
+- NEW: https://robaws.com/nl-NL/node/443
