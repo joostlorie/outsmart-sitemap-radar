@@ -1,6 +1,6 @@
 {
   "source_url": "https://hero-software.nl/sitemaps-3-sitemap.xml",
-  "url_count": 129,
+  "url_count": 130,
   "urls": {
     "https://hero-software.nl/blog": "2025-11-14T11:14:37+01:00",
     "https://hero-software.nl/blog/hero-automation": "2026-05-06T15:55:27+02:00",
@@ -28,6 +28,7 @@
     "https://hero-software.nl/blog/digitalisering": "2025-11-14T11:18:49+01:00",
     "https://hero-software.nl/blog/digitalisering/website-voor-vakmensen": "2025-12-03T13:23:35+01:00",
     "https://hero-software.nl/blog/digitalisering/wat-betekent-ai-voor-vakmensen": "2026-12-04T17:27:40+01:00",
+    "https://hero-software.nl/blog/digitalisering/webinar-hero": "2026-12-18T15:12:49+01:00",
     "https://hero-software.nl/blog/elektro": "2025-11-14T11:19:25+01:00",
     "https://hero-software.nl/blog/elektro/comfortgrid": "2026-04-02T13:52:39+02:00",
     "https://hero-software.nl/blog/ervaringsverhalen": "2025-11-14T11:20:07+01:00",
@@ -53,9 +54,9 @@
     "https://hero-software.nl/blog/wet-en-regelgeving/energiewet-collectieve-warmte-2026": "2026-03-31T16:08:11+02:00",
     "https://hero-software.nl/blog/zonne-energie": "2025-11-14T11:27:17+01:00",
     "https://hero-software.nl/blog/zonne-energie/micazon": "2026-12-11T15:38:05+01:00",
-    "https://hero-software.nl/": "2026-12-14T17:48:48+01:00",
-    "https://hero-software.nl/functionaliteiten": "2026-12-14T17:50:35+01:00",
-    "https://hero-software.nl/functionaliteiten/factuur-maken": "2026-12-14T17:55:18+01:00",
+    "https://hero-software.nl/": "2026-12-17T16:20:01+01:00",
+    "https://hero-software.nl/functionaliteiten": "2026-12-18T16:40:06+01:00",
+    "https://hero-software.nl/functionaliteiten/factuur-maken": "2026-12-18T16:42:08+01:00",
     "https://hero-software.nl/functionaliteiten/offerte-maken": "2026-12-14T17:56:27+01:00",
     "https://hero-software.nl/functionaliteiten/digitaal-planbord": "2026-05-07T15:19:11+02:00",
     "https://hero-software.nl/functionaliteiten/digitale-handtekening": "2026-10-19T11:19:07+02:00",
@@ -65,15 +66,15 @@
     "https://hero-software.nl/functionaliteiten/hero-copilot/copilot-use-case-snellere-offertebeslissingen": "2026-09-09T10:19:27+02:00",
     "https://hero-software.nl/functionaliteiten/hero-copilot/copilot-use-case-geautomatiseerde-planning-perfecte-uitvoering": "2026-09-24T18:35:24+02:00",
     "https://hero-software.nl/functionaliteiten/hero-copilot/copilot-use-case-geautomatiseerde-review-verzoeken": "2026-09-09T10:21:23+02:00",
-    "https://hero-software.nl/functionaliteiten/werkbon-software": "2026-05-07T15:48:13+02:00",
-    "https://hero-software.nl/functionaliteiten/mobiele-app": "2026-12-08T07:14:31+01:00",
+    "https://hero-software.nl/functionaliteiten/werkbon-software": "2026-12-18T16:45:15+01:00",
+    "https://hero-software.nl/functionaliteiten/mobiele-app": "2026-12-18T16:33:25+01:00",
     "https://hero-software.nl/functionaliteiten/koppelingen": "2026-12-03T16:51:31+01:00",
     "https://hero-software.nl/functionaliteiten/koppelingen/groothandels": "2026-12-03T16:53:30+01:00",
     "https://hero-software.nl/ai": "2026-12-08T07:10:23+01:00",
     "https://hero-software.nl/industrie": "2026-12-14T17:51:33+01:00",
-    "https://hero-software.nl/industrie/calculatieprogramma-bouw": "2026-12-14T18:01:20+01:00",
-    "https://hero-software.nl/industrie/software-bouwbedrijf": "2026-12-14T18:01:22+01:00",
-    "https://hero-software.nl/industrie/hvac-software": "2026-10-14T12:04:21+02:00",
+    "https://hero-software.nl/industrie/calculatieprogramma-bouw": "2026-12-18T16:35:28+01:00",
+    "https://hero-software.nl/industrie/software-bouwbedrijf": "2026-12-18T16:37:06+01:00",
+    "https://hero-software.nl/industrie/hvac-software": "2026-12-18T16:39:28+01:00",
     "https://hero-software.nl/industrie/schilder": "2026-12-08T07:12:27+01:00",
     "https://hero-software.nl/industrie/elektricien": "2026-12-08T07:11:26+01:00",
     "https://hero-software.nl/industrie/duurzame-installateurs": "2026-12-08T07:13:49+01:00",
@@ -130,6 +131,6 @@
     "https://hero-software.nl/supportcentrum/onboarding/planbord-afspraken-projectpipeline/afspraakcategorieen-aanmaken": "2026-03-18T16:49:49+01:00",
     "https://hero-software.nl/supportcentrum/onboarding/planbord-afspraken-projectpipeline/kalendersynchronisatie-kalender-importeren": "2026-03-18T16:49:52+01:00",
     "https://hero-software.nl/supportcentrum/onboarding/planbord-afspraken-projectpipeline/projecttypen-stappen": "2026-03-18T16:49:54+01:00",
-    "https://hero-software.nl/signup": "2026-08-19T09:56:42+02:00"
+    "https://hero-software.nl/signup": "2026-12-17T10:45:50+01:00"
   }
 }

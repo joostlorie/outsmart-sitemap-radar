@@ -1,9 +1,8 @@
 # Hero Software — sitemap diff
 
-Bijgewerkt: 2026-12-14T23:58:59.097970+00:00
+Bijgewerkt: 2026-12-21T13:53:02.562808+00:00
 
-NEW: 2  |  REMOVED: 0  |  LASTMOD_CHANGED: 16 (zwak signaal)  |  UNCHANGED: 111
+NEW: 1  |  REMOVED: 0  |  LASTMOD_CHANGED: 9 (zwak signaal)  |  UNCHANGED: 120
 
-## /blog/  (+2 / -0)
-- NEW: https://hero-software.nl/blog/hero-nieuws/hero-nieuws-dec-26
-- NEW: https://hero-software.nl/blog/zonne-energie/micazon
+## /blog/  (+1 / -0)
+- NEW: https://hero-software.nl/blog/digitalisering/webinar-hero
